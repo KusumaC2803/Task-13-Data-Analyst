@@ -1,0 +1,12 @@
+--------------------------------------------------
+AFTER INDEX OPTIMIZATION
+--------------------------------------------------
+
+Total Sales by Region : 0.0222 sec
+
+Sales by Category : 0.0069 sec
+
+Top 10 Products : 0.0357 sec
+
+Monthly Sales : 0.0082 sec
+Total Dashboard Load Time : 0.0729 sec

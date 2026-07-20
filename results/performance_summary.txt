@@ -1,0 +1,16 @@
+Dashboard Performance Optimization Summary
+
+Techniques Used
+
+1. Query Profiling
+   - Measured execution time for each dashboard query.
+
+2. SQLite Indexing
+   - Added indexes on frequently used columns.
+
+3. Query Caching
+   - Cached repeated query results to avoid executing identical SQL multiple times.
+
+Outcome
+
+Dashboard became more responsive after applying these optimization techniques.
